@@ -2,6 +2,7 @@
 <a id="intro"></a>
 ## 📝 Introduction
 
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 A curated list of high-quality open-source projects, research implementations, and developer tools for **Unitree Robotics** platforms—including **Go2**, **G1**, **H1**, **H1-2**, **B2**, and **Aliengo**. This collection empowers robotics researchers and engineers with reproducible codebases, simulation environments, and real-world deployment examples spanning **locomotion**, **teleoperation**, **SLAM**, and **reinforcement learning**. Emphasis is placed on projects with public code, clear hardware integration, and active community or academic support. Key terms: Unitree-Go2, Unitree-G1, Unitree-H1, Unitree-H1-2, Unitree-B2, Unitree-Aliengo.
 
 <a id="scope"></a>
